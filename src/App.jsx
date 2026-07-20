@@ -14,20 +14,15 @@ function App(){
 
   function addVerification(){
 
-    if(name !== ""){
+ console.log(name);
 
-      setUsers([
-        ...users,
-        name
-      ]);
+ if(name !== ""){
 
-      setName("");
+   setUsers([...users,name]); 
 
-    }
+ }
 
-  }
-
-
+}
 
   return(
 

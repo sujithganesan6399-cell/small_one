@@ -10,7 +10,6 @@ function VerificationForm({name, setName, addVerification}) {
         onChange={(e)=>setName(e.target.value)}
       />
 
-
       <button onClick={addVerification}>
         Verify
       </button>
@@ -18,6 +17,5 @@ function VerificationForm({name, setName, addVerification}) {
     </div>
   )
 }
-
 
 export default VerificationForm;

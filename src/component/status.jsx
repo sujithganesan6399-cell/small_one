@@ -1,32 +1,18 @@
 function VerificationList({users}){
 
-  return(
-    <div>
+ return(
+   <ul>
 
-      <h2>
-        Verified Users
-      </h2>
+    {
+      users.map((user,index)=>(
+        <li key={index}>
+          {user} ✅
+        </li>
+      ))
+    }
 
-
-      <ul>
-
-        {
-          users.map((user,index)=>(
-
-            <li key={index}>
-              {user} ✅
-            </li>
-
-          ))
-        }
-
-      </ul>
-
-
-    </div>
-  )
+   </ul>
+ )
 
 }
-
-
 export default VerificationList;
