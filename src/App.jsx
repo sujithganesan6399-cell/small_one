@@ -1,8 +1,7 @@
 import {useState} from "react";
 
-import VerificationForm from "./component/verify.jsx";
-import Status from "./component/status.jsx";
-
+import VerificationForm from "./component/Verify";
+import VerificationList from "./component/status";
 
 
 function App(){
