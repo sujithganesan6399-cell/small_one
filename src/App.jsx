@@ -4,33 +4,30 @@ import VerificationForm from "./component/verify.jsx";
 import Status from "./component/status.jsx";
 
 
+
 function App(){
 
   const [name,setName] = useState("");
 
-  const [message,setMessage] = useState(
-    "Not Verified"
-  );
+  const [users,setUsers] = useState([]);
 
 
-  function verifyUser(){
+
+  function addVerification(){
 
     if(name !== ""){
 
-      setMessage(
-        "User Verified Successfully ✅"
-      );
+      setUsers([
+        ...users,
+        name
+      ]);
 
-    }
-    else{
-
-      setMessage(
-        "Please enter your name"
-      );
+      setName("");
 
     }
 
   }
+
 
 
   return(
@@ -38,7 +35,7 @@ function App(){
     <div>
 
       <h1>
-        User Verification
+        User Verification System
       </h1>
 
 
@@ -48,13 +45,15 @@ function App(){
 
         setName={setName}
 
-        verifyUser={verifyUser}
+        addVerification={addVerification}
 
       />
 
 
-      <Status
-        message={message}
+      <VerificationList
+
+        users={users}
+
       />
 
 

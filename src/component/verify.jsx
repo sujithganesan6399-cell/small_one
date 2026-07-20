@@ -1,17 +1,17 @@
-function VerificationForm({name, setName, verifyUser}) {
+function VerificationForm({name, setName, addVerification}) {
 
   return (
     <div>
 
       <input
         type="text"
-        placeholder="Enter your name"
+        placeholder="Enter user name"
         value={name}
         onChange={(e)=>setName(e.target.value)}
       />
 
 
-      <button onClick={verifyUser}>
+      <button onClick={addVerification}>
         Verify
       </button>
 

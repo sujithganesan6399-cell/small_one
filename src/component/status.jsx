@@ -1,12 +1,32 @@
-function Status({message}){
+function VerificationList({users}){
 
   return(
-    <h2>
-      {message}
-    </h2>
+    <div>
+
+      <h2>
+        Verified Users
+      </h2>
+
+
+      <ul>
+
+        {
+          users.map((user,index)=>(
+
+            <li key={index}>
+              {user} ✅
+            </li>
+
+          ))
+        }
+
+      </ul>
+
+
+    </div>
   )
 
 }
 
 
-export default Status;
+export default VerificationList;
